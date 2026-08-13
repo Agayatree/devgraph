@@ -1,0 +1,1742 @@
+{
+  "nodes": [
+    {
+      "labels": [
+        "Skill"
+      ],
+      "properties": {
+        "name": "React"
+      }
+    },
+    {
+      "labels": [
+        "Skill"
+      ],
+      "properties": {
+        "name": "JavaScript"
+      }
+    },
+    {
+      "labels": [
+        "Skill"
+      ],
+      "properties": {
+        "name": "HTML"
+      }
+    },
+    {
+      "labels": [
+        "Skill"
+      ],
+      "properties": {
+        "name": "CSS"
+      }
+    },
+    {
+      "labels": [
+        "Skill"
+      ],
+      "properties": {
+        "name": "Tailwind CSS"
+      }
+    },
+    {
+      "labels": [
+        "Skill"
+      ],
+      "properties": {
+        "name": "Node.js"
+      }
+    },
+    {
+      "labels": [
+        "Skill"
+      ],
+      "properties": {
+        "name": "Express.js"
+      }
+    },
+    {
+      "labels": [
+        "Skill"
+      ],
+      "properties": {
+        "name": "MongoDB"
+      }
+    },
+    {
+      "labels": [
+        "Skill"
+      ],
+      "properties": {
+        "name": "TypeScript"
+      }
+    },
+    {
+      "labels": [
+        "Skill"
+      ],
+      "properties": {
+        "name": "Git"
+      }
+    },
+    {
+      "labels": [
+        "Skill"
+      ],
+      "properties": {
+        "name": "REST APIs"
+      }
+    },
+    {
+      "labels": [
+        "Skill"
+      ],
+      "properties": {
+        "name": "Next.js"
+      }
+    },
+    {
+      "labels": [
+        "Technology"
+      ],
+      "properties": {
+        "name": "React"
+      }
+    },
+    {
+      "labels": [
+        "Technology"
+      ],
+      "properties": {
+        "name": "JavaScript"
+      }
+    },
+    {
+      "labels": [
+        "Technology"
+      ],
+      "properties": {
+        "name": "Node.js"
+      }
+    },
+    {
+      "labels": [
+        "Technology"
+      ],
+      "properties": {
+        "name": "Express.js"
+      }
+    },
+    {
+      "labels": [
+        "Technology"
+      ],
+      "properties": {
+        "name": "TypeScript"
+      }
+    },
+    {
+      "labels": [
+        "Technology"
+      ],
+      "properties": {
+        "name": "Tailwind CSS"
+      }
+    },
+    {
+      "labels": [
+        "Technology"
+      ],
+      "properties": {
+        "name": "Next.js"
+      }
+    },
+    {
+      "labels": [
+        "Company"
+      ],
+      "properties": {
+        "id": "comp-technova",
+        "name": "TechNova",
+        "location": "Bangalore"
+      }
+    },
+    {
+      "labels": [
+        "Company"
+      ],
+      "properties": {
+        "id": "comp-webworks",
+        "name": "WebWorks",
+        "location": "Remote"
+      }
+    },
+    {
+      "labels": [
+        "Company"
+      ],
+      "properties": {
+        "id": "comp-codelabs",
+        "name": "CodeLabs",
+        "location": "Mumbai"
+      }
+    },
+    {
+      "labels": [
+        "Company"
+      ],
+      "properties": {
+        "id": "comp-innovatex",
+        "name": "InnovateX",
+        "location": "Hyderabad"
+      }
+    },
+    {
+      "labels": [
+        "Company"
+      ],
+      "properties": {
+        "id": "comp-cloudbridge",
+        "name": "CloudBridge",
+        "location": "Pune"
+      }
+    },
+    {
+      "labels": [
+        "Developer"
+      ],
+      "properties": {
+        "id": "dev-priya",
+        "name": "Priya Sharma",
+        "role": "Frontend Developer",
+        "location": "Bangalore"
+      }
+    },
+    {
+      "labels": [
+        "Developer"
+      ],
+      "properties": {
+        "id": "dev-rahul",
+        "name": "Rahul Verma",
+        "role": "Full Stack Developer",
+        "location": "Delhi"
+      }
+    },
+    {
+      "labels": [
+        "Developer"
+      ],
+      "properties": {
+        "id": "dev-ananya",
+        "name": "Ananya Das",
+        "role": "UI Engineer",
+        "location": "Kolkata"
+      }
+    },
+    {
+      "labels": [
+        "Developer"
+      ],
+      "properties": {
+        "id": "dev-arjun",
+        "name": "Arjun Mehta",
+        "role": "Software Engineer",
+        "location": "Mumbai"
+      }
+    },
+    {
+      "labels": [
+        "Developer"
+      ],
+      "properties": {
+        "id": "dev-sneha",
+        "name": "Sneha Patel",
+        "role": "React Developer",
+        "location": "Ahmedabad"
+      }
+    },
+    {
+      "labels": [
+        "Developer"
+      ],
+      "properties": {
+        "id": "dev-rohan",
+        "name": "Rohan Singh",
+        "role": "JavaScript Developer",
+        "location": "Pune"
+      }
+    },
+    {
+      "labels": [
+        "Project"
+      ],
+      "properties": {
+        "id": "proj-ecommerce",
+        "name": "E-Commerce Dashboard",
+        "description": "A high-performance modern commerce portal dashboard"
+      }
+    },
+    {
+      "labels": [
+        "Project"
+      ],
+      "properties": {
+        "id": "proj-student",
+        "name": "Student Management System",
+        "description": "A system for tracking student enrollment and grading analytics"
+      }
+    },
+    {
+      "labels": [
+        "Project"
+      ],
+      "properties": {
+        "id": "proj-task",
+        "name": "Task Management App",
+        "description": "Collaborative kanban boards and workflow automation tool"
+      }
+    },
+    {
+      "labels": [
+        "Project"
+      ],
+      "properties": {
+        "id": "proj-inventory",
+        "name": "Inventory Dashboard",
+        "description": "Real-time stock alerts and asset tracking application"
+      }
+    },
+    {
+      "labels": [
+        "Project"
+      ],
+      "properties": {
+        "id": "proj-learning",
+        "name": "Learning Platform",
+        "description": "Video streaming and interactive quiz courseware hub"
+      }
+    },
+    {
+      "labels": [
+        "Job"
+      ],
+      "properties": {
+        "id": "job-frontend",
+        "title": "Frontend Developer",
+        "type": "Full-time",
+        "location": "Bangalore"
+      }
+    },
+    {
+      "labels": [
+        "Job"
+      ],
+      "properties": {
+        "id": "job-react",
+        "title": "React Developer",
+        "type": "Contract",
+        "location": "Remote"
+      }
+    },
+    {
+      "labels": [
+        "Job"
+      ],
+      "properties": {
+        "id": "job-fullstack",
+        "title": "Full Stack Developer",
+        "type": "Full-time",
+        "location": "Mumbai"
+      }
+    },
+    {
+      "labels": [
+        "Job"
+      ],
+      "properties": {
+        "id": "job-js",
+        "title": "JavaScript Developer",
+        "type": "Part-time",
+        "location": "Remote"
+      }
+    },
+    {
+      "labels": [
+        "Job"
+      ],
+      "properties": {
+        "id": "job-ui",
+        "title": "UI Engineer",
+        "type": "Full-time",
+        "location": "Hyderabad"
+      }
+    },
+    {
+      "labels": [
+        "Job"
+      ],
+      "properties": {
+        "id": "job-swe",
+        "title": "Software Engineer",
+        "type": "Full-time",
+        "location": "Bangalore"
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "type": "HAS_SKILL",
+      "startNode": {
+        "label": "Developer",
+        "key": "id",
+        "value": "dev-priya"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "React"
+      }
+    },
+    {
+      "type": "HAS_SKILL",
+      "startNode": {
+        "label": "Developer",
+        "key": "id",
+        "value": "dev-priya"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "JavaScript"
+      }
+    },
+    {
+      "type": "HAS_SKILL",
+      "startNode": {
+        "label": "Developer",
+        "key": "id",
+        "value": "dev-priya"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "HTML"
+      }
+    },
+    {
+      "type": "HAS_SKILL",
+      "startNode": {
+        "label": "Developer",
+        "key": "id",
+        "value": "dev-priya"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "CSS"
+      }
+    },
+    {
+      "type": "HAS_SKILL",
+      "startNode": {
+        "label": "Developer",
+        "key": "id",
+        "value": "dev-priya"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "Tailwind CSS"
+      }
+    },
+    {
+      "type": "HAS_SKILL",
+      "startNode": {
+        "label": "Developer",
+        "key": "id",
+        "value": "dev-priya"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "Git"
+      }
+    },
+    {
+      "type": "HAS_SKILL",
+      "startNode": {
+        "label": "Developer",
+        "key": "id",
+        "value": "dev-rahul"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "React"
+      }
+    },
+    {
+      "type": "HAS_SKILL",
+      "startNode": {
+        "label": "Developer",
+        "key": "id",
+        "value": "dev-rahul"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "JavaScript"
+      }
+    },
+    {
+      "type": "HAS_SKILL",
+      "startNode": {
+        "label": "Developer",
+        "key": "id",
+        "value": "dev-rahul"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "Node.js"
+      }
+    },
+    {
+      "type": "HAS_SKILL",
+      "startNode": {
+        "label": "Developer",
+        "key": "id",
+        "value": "dev-rahul"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "Express.js"
+      }
+    },
+    {
+      "type": "HAS_SKILL",
+      "startNode": {
+        "label": "Developer",
+        "key": "id",
+        "value": "dev-rahul"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "MongoDB"
+      }
+    },
+    {
+      "type": "HAS_SKILL",
+      "startNode": {
+        "label": "Developer",
+        "key": "id",
+        "value": "dev-rahul"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "REST APIs"
+      }
+    },
+    {
+      "type": "HAS_SKILL",
+      "startNode": {
+        "label": "Developer",
+        "key": "id",
+        "value": "dev-rahul"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "Git"
+      }
+    },
+    {
+      "type": "HAS_SKILL",
+      "startNode": {
+        "label": "Developer",
+        "key": "id",
+        "value": "dev-ananya"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "React"
+      }
+    },
+    {
+      "type": "HAS_SKILL",
+      "startNode": {
+        "label": "Developer",
+        "key": "id",
+        "value": "dev-ananya"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "JavaScript"
+      }
+    },
+    {
+      "type": "HAS_SKILL",
+      "startNode": {
+        "label": "Developer",
+        "key": "id",
+        "value": "dev-ananya"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "HTML"
+      }
+    },
+    {
+      "type": "HAS_SKILL",
+      "startNode": {
+        "label": "Developer",
+        "key": "id",
+        "value": "dev-ananya"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "CSS"
+      }
+    },
+    {
+      "type": "HAS_SKILL",
+      "startNode": {
+        "label": "Developer",
+        "key": "id",
+        "value": "dev-ananya"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "Tailwind CSS"
+      }
+    },
+    {
+      "type": "HAS_SKILL",
+      "startNode": {
+        "label": "Developer",
+        "key": "id",
+        "value": "dev-arjun"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "JavaScript"
+      }
+    },
+    {
+      "type": "HAS_SKILL",
+      "startNode": {
+        "label": "Developer",
+        "key": "id",
+        "value": "dev-arjun"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "Node.js"
+      }
+    },
+    {
+      "type": "HAS_SKILL",
+      "startNode": {
+        "label": "Developer",
+        "key": "id",
+        "value": "dev-arjun"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "TypeScript"
+      }
+    },
+    {
+      "type": "HAS_SKILL",
+      "startNode": {
+        "label": "Developer",
+        "key": "id",
+        "value": "dev-arjun"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "REST APIs"
+      }
+    },
+    {
+      "type": "HAS_SKILL",
+      "startNode": {
+        "label": "Developer",
+        "key": "id",
+        "value": "dev-arjun"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "Git"
+      }
+    },
+    {
+      "type": "HAS_SKILL",
+      "startNode": {
+        "label": "Developer",
+        "key": "id",
+        "value": "dev-sneha"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "React"
+      }
+    },
+    {
+      "type": "HAS_SKILL",
+      "startNode": {
+        "label": "Developer",
+        "key": "id",
+        "value": "dev-sneha"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "JavaScript"
+      }
+    },
+    {
+      "type": "HAS_SKILL",
+      "startNode": {
+        "label": "Developer",
+        "key": "id",
+        "value": "dev-sneha"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "Tailwind CSS"
+      }
+    },
+    {
+      "type": "HAS_SKILL",
+      "startNode": {
+        "label": "Developer",
+        "key": "id",
+        "value": "dev-sneha"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "Next.js"
+      }
+    },
+    {
+      "type": "HAS_SKILL",
+      "startNode": {
+        "label": "Developer",
+        "key": "id",
+        "value": "dev-sneha"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "Git"
+      }
+    },
+    {
+      "type": "HAS_SKILL",
+      "startNode": {
+        "label": "Developer",
+        "key": "id",
+        "value": "dev-rohan"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "JavaScript"
+      }
+    },
+    {
+      "type": "HAS_SKILL",
+      "startNode": {
+        "label": "Developer",
+        "key": "id",
+        "value": "dev-rohan"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "HTML"
+      }
+    },
+    {
+      "type": "HAS_SKILL",
+      "startNode": {
+        "label": "Developer",
+        "key": "id",
+        "value": "dev-rohan"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "CSS"
+      }
+    },
+    {
+      "type": "HAS_SKILL",
+      "startNode": {
+        "label": "Developer",
+        "key": "id",
+        "value": "dev-rohan"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "Git"
+      }
+    },
+    {
+      "type": "HAS_SKILL",
+      "startNode": {
+        "label": "Developer",
+        "key": "id",
+        "value": "dev-rohan"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "TypeScript"
+      }
+    },
+    {
+      "type": "WORKED_ON",
+      "startNode": {
+        "label": "Developer",
+        "key": "id",
+        "value": "dev-priya"
+      },
+      "endNode": {
+        "label": "Project",
+        "key": "id",
+        "value": "proj-ecommerce"
+      }
+    },
+    {
+      "type": "WORKED_ON",
+      "startNode": {
+        "label": "Developer",
+        "key": "id",
+        "value": "dev-priya"
+      },
+      "endNode": {
+        "label": "Project",
+        "key": "id",
+        "value": "proj-task"
+      }
+    },
+    {
+      "type": "WORKED_ON",
+      "startNode": {
+        "label": "Developer",
+        "key": "id",
+        "value": "dev-rahul"
+      },
+      "endNode": {
+        "label": "Project",
+        "key": "id",
+        "value": "proj-learning"
+      }
+    },
+    {
+      "type": "WORKED_ON",
+      "startNode": {
+        "label": "Developer",
+        "key": "id",
+        "value": "dev-rahul"
+      },
+      "endNode": {
+        "label": "Project",
+        "key": "id",
+        "value": "proj-student"
+      }
+    },
+    {
+      "type": "WORKED_ON",
+      "startNode": {
+        "label": "Developer",
+        "key": "id",
+        "value": "dev-ananya"
+      },
+      "endNode": {
+        "label": "Project",
+        "key": "id",
+        "value": "proj-ecommerce"
+      }
+    },
+    {
+      "type": "WORKED_ON",
+      "startNode": {
+        "label": "Developer",
+        "key": "id",
+        "value": "dev-ananya"
+      },
+      "endNode": {
+        "label": "Project",
+        "key": "id",
+        "value": "proj-inventory"
+      }
+    },
+    {
+      "type": "WORKED_ON",
+      "startNode": {
+        "label": "Developer",
+        "key": "id",
+        "value": "dev-arjun"
+      },
+      "endNode": {
+        "label": "Project",
+        "key": "id",
+        "value": "proj-student"
+      }
+    },
+    {
+      "type": "WORKED_ON",
+      "startNode": {
+        "label": "Developer",
+        "key": "id",
+        "value": "dev-sneha"
+      },
+      "endNode": {
+        "label": "Project",
+        "key": "id",
+        "value": "proj-task"
+      }
+    },
+    {
+      "type": "WORKED_ON",
+      "startNode": {
+        "label": "Developer",
+        "key": "id",
+        "value": "dev-sneha"
+      },
+      "endNode": {
+        "label": "Project",
+        "key": "id",
+        "value": "proj-learning"
+      }
+    },
+    {
+      "type": "WORKED_ON",
+      "startNode": {
+        "label": "Developer",
+        "key": "id",
+        "value": "dev-rohan"
+      },
+      "endNode": {
+        "label": "Project",
+        "key": "id",
+        "value": "proj-inventory"
+      }
+    },
+    {
+      "type": "USES",
+      "startNode": {
+        "label": "Project",
+        "key": "id",
+        "value": "proj-ecommerce"
+      },
+      "endNode": {
+        "label": "Technology",
+        "key": "name",
+        "value": "React"
+      }
+    },
+    {
+      "type": "USES",
+      "startNode": {
+        "label": "Project",
+        "key": "id",
+        "value": "proj-ecommerce"
+      },
+      "endNode": {
+        "label": "Technology",
+        "key": "name",
+        "value": "JavaScript"
+      }
+    },
+    {
+      "type": "USES",
+      "startNode": {
+        "label": "Project",
+        "key": "id",
+        "value": "proj-ecommerce"
+      },
+      "endNode": {
+        "label": "Technology",
+        "key": "name",
+        "value": "Tailwind CSS"
+      }
+    },
+    {
+      "type": "USES",
+      "startNode": {
+        "label": "Project",
+        "key": "id",
+        "value": "proj-student"
+      },
+      "endNode": {
+        "label": "Technology",
+        "key": "name",
+        "value": "React"
+      }
+    },
+    {
+      "type": "USES",
+      "startNode": {
+        "label": "Project",
+        "key": "id",
+        "value": "proj-student"
+      },
+      "endNode": {
+        "label": "Technology",
+        "key": "name",
+        "value": "Node.js"
+      }
+    },
+    {
+      "type": "USES",
+      "startNode": {
+        "label": "Project",
+        "key": "id",
+        "value": "proj-student"
+      },
+      "endNode": {
+        "label": "Technology",
+        "key": "name",
+        "value": "Express.js"
+      }
+    },
+    {
+      "type": "USES",
+      "startNode": {
+        "label": "Project",
+        "key": "id",
+        "value": "proj-task"
+      },
+      "endNode": {
+        "label": "Technology",
+        "key": "name",
+        "value": "React"
+      }
+    },
+    {
+      "type": "USES",
+      "startNode": {
+        "label": "Project",
+        "key": "id",
+        "value": "proj-task"
+      },
+      "endNode": {
+        "label": "Technology",
+        "key": "name",
+        "value": "Tailwind CSS"
+      }
+    },
+    {
+      "type": "USES",
+      "startNode": {
+        "label": "Project",
+        "key": "id",
+        "value": "proj-task"
+      },
+      "endNode": {
+        "label": "Technology",
+        "key": "name",
+        "value": "Next.js"
+      }
+    },
+    {
+      "type": "USES",
+      "startNode": {
+        "label": "Project",
+        "key": "id",
+        "value": "proj-inventory"
+      },
+      "endNode": {
+        "label": "Technology",
+        "key": "name",
+        "value": "JavaScript"
+      }
+    },
+    {
+      "type": "USES",
+      "startNode": {
+        "label": "Project",
+        "key": "id",
+        "value": "proj-inventory"
+      },
+      "endNode": {
+        "label": "Technology",
+        "key": "name",
+        "value": "Tailwind CSS"
+      }
+    },
+    {
+      "type": "USES",
+      "startNode": {
+        "label": "Project",
+        "key": "id",
+        "value": "proj-learning"
+      },
+      "endNode": {
+        "label": "Technology",
+        "key": "name",
+        "value": "React"
+      }
+    },
+    {
+      "type": "USES",
+      "startNode": {
+        "label": "Project",
+        "key": "id",
+        "value": "proj-learning"
+      },
+      "endNode": {
+        "label": "Technology",
+        "key": "name",
+        "value": "Node.js"
+      }
+    },
+    {
+      "type": "USES",
+      "startNode": {
+        "label": "Project",
+        "key": "id",
+        "value": "proj-learning"
+      },
+      "endNode": {
+        "label": "Technology",
+        "key": "name",
+        "value": "Express.js"
+      }
+    },
+    {
+      "type": "USES",
+      "startNode": {
+        "label": "Project",
+        "key": "id",
+        "value": "proj-learning"
+      },
+      "endNode": {
+        "label": "Technology",
+        "key": "name",
+        "value": "TypeScript"
+      }
+    },
+    {
+      "type": "REQUIRES",
+      "startNode": {
+        "label": "Job",
+        "key": "id",
+        "value": "job-frontend"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "React"
+      }
+    },
+    {
+      "type": "REQUIRES",
+      "startNode": {
+        "label": "Job",
+        "key": "id",
+        "value": "job-frontend"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "JavaScript"
+      }
+    },
+    {
+      "type": "REQUIRES",
+      "startNode": {
+        "label": "Job",
+        "key": "id",
+        "value": "job-frontend"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "HTML"
+      }
+    },
+    {
+      "type": "REQUIRES",
+      "startNode": {
+        "label": "Job",
+        "key": "id",
+        "value": "job-frontend"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "CSS"
+      }
+    },
+    {
+      "type": "REQUIRES",
+      "startNode": {
+        "label": "Job",
+        "key": "id",
+        "value": "job-frontend"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "Tailwind CSS"
+      }
+    },
+    {
+      "type": "REQUIRES",
+      "startNode": {
+        "label": "Job",
+        "key": "id",
+        "value": "job-frontend"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "Git"
+      }
+    },
+    {
+      "type": "REQUIRES",
+      "startNode": {
+        "label": "Job",
+        "key": "id",
+        "value": "job-react"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "React"
+      }
+    },
+    {
+      "type": "REQUIRES",
+      "startNode": {
+        "label": "Job",
+        "key": "id",
+        "value": "job-react"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "JavaScript"
+      }
+    },
+    {
+      "type": "REQUIRES",
+      "startNode": {
+        "label": "Job",
+        "key": "id",
+        "value": "job-react"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "Tailwind CSS"
+      }
+    },
+    {
+      "type": "REQUIRES",
+      "startNode": {
+        "label": "Job",
+        "key": "id",
+        "value": "job-react"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "Next.js"
+      }
+    },
+    {
+      "type": "REQUIRES",
+      "startNode": {
+        "label": "Job",
+        "key": "id",
+        "value": "job-react"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "Git"
+      }
+    },
+    {
+      "type": "REQUIRES",
+      "startNode": {
+        "label": "Job",
+        "key": "id",
+        "value": "job-fullstack"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "React"
+      }
+    },
+    {
+      "type": "REQUIRES",
+      "startNode": {
+        "label": "Job",
+        "key": "id",
+        "value": "job-fullstack"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "JavaScript"
+      }
+    },
+    {
+      "type": "REQUIRES",
+      "startNode": {
+        "label": "Job",
+        "key": "id",
+        "value": "job-fullstack"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "Node.js"
+      }
+    },
+    {
+      "type": "REQUIRES",
+      "startNode": {
+        "label": "Job",
+        "key": "id",
+        "value": "job-fullstack"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "Express.js"
+      }
+    },
+    {
+      "type": "REQUIRES",
+      "startNode": {
+        "label": "Job",
+        "key": "id",
+        "value": "job-fullstack"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "MongoDB"
+      }
+    },
+    {
+      "type": "REQUIRES",
+      "startNode": {
+        "label": "Job",
+        "key": "id",
+        "value": "job-fullstack"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "REST APIs"
+      }
+    },
+    {
+      "type": "REQUIRES",
+      "startNode": {
+        "label": "Job",
+        "key": "id",
+        "value": "job-js"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "JavaScript"
+      }
+    },
+    {
+      "type": "REQUIRES",
+      "startNode": {
+        "label": "Job",
+        "key": "id",
+        "value": "job-js"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "HTML"
+      }
+    },
+    {
+      "type": "REQUIRES",
+      "startNode": {
+        "label": "Job",
+        "key": "id",
+        "value": "job-js"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "CSS"
+      }
+    },
+    {
+      "type": "REQUIRES",
+      "startNode": {
+        "label": "Job",
+        "key": "id",
+        "value": "job-js"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "Git"
+      }
+    },
+    {
+      "type": "REQUIRES",
+      "startNode": {
+        "label": "Job",
+        "key": "id",
+        "value": "job-js"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "TypeScript"
+      }
+    },
+    {
+      "type": "REQUIRES",
+      "startNode": {
+        "label": "Job",
+        "key": "id",
+        "value": "job-ui"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "React"
+      }
+    },
+    {
+      "type": "REQUIRES",
+      "startNode": {
+        "label": "Job",
+        "key": "id",
+        "value": "job-ui"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "HTML"
+      }
+    },
+    {
+      "type": "REQUIRES",
+      "startNode": {
+        "label": "Job",
+        "key": "id",
+        "value": "job-ui"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "CSS"
+      }
+    },
+    {
+      "type": "REQUIRES",
+      "startNode": {
+        "label": "Job",
+        "key": "id",
+        "value": "job-ui"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "Tailwind CSS"
+      }
+    },
+    {
+      "type": "REQUIRES",
+      "startNode": {
+        "label": "Job",
+        "key": "id",
+        "value": "job-swe"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "JavaScript"
+      }
+    },
+    {
+      "type": "REQUIRES",
+      "startNode": {
+        "label": "Job",
+        "key": "id",
+        "value": "job-swe"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "Node.js"
+      }
+    },
+    {
+      "type": "REQUIRES",
+      "startNode": {
+        "label": "Job",
+        "key": "id",
+        "value": "job-swe"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "TypeScript"
+      }
+    },
+    {
+      "type": "REQUIRES",
+      "startNode": {
+        "label": "Job",
+        "key": "id",
+        "value": "job-swe"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "REST APIs"
+      }
+    },
+    {
+      "type": "REQUIRES",
+      "startNode": {
+        "label": "Job",
+        "key": "id",
+        "value": "job-swe"
+      },
+      "endNode": {
+        "label": "Skill",
+        "key": "name",
+        "value": "Git"
+      }
+    },
+    {
+      "type": "POSTED_BY",
+      "startNode": {
+        "label": "Job",
+        "key": "id",
+        "value": "job-frontend"
+      },
+      "endNode": {
+        "label": "Company",
+        "key": "id",
+        "value": "comp-technova"
+      }
+    },
+    {
+      "type": "POSTED_BY",
+      "startNode": {
+        "label": "Job",
+        "key": "id",
+        "value": "job-react"
+      },
+      "endNode": {
+        "label": "Company",
+        "key": "id",
+        "value": "comp-webworks"
+      }
+    },
+    {
+      "type": "POSTED_BY",
+      "startNode": {
+        "label": "Job",
+        "key": "id",
+        "value": "job-fullstack"
+      },
+      "endNode": {
+        "label": "Company",
+        "key": "id",
+        "value": "comp-codelabs"
+      }
+    },
+    {
+      "type": "POSTED_BY",
+      "startNode": {
+        "label": "Job",
+        "key": "id",
+        "value": "job-js"
+      },
+      "endNode": {
+        "label": "Company",
+        "key": "id",
+        "value": "comp-innovatex"
+      }
+    },
+    {
+      "type": "POSTED_BY",
+      "startNode": {
+        "label": "Job",
+        "key": "id",
+        "value": "job-ui"
+      },
+      "endNode": {
+        "label": "Company",
+        "key": "id",
+        "value": "comp-cloudbridge"
+      }
+    },
+    {
+      "type": "POSTED_BY",
+      "startNode": {
+        "label": "Job",
+        "key": "id",
+        "value": "job-swe"
+      },
+      "endNode": {
+        "label": "Company",
+        "key": "id",
+        "value": "comp-technova"
+      }
+    },
+    {
+      "type": "INTERESTED_IN",
+      "startNode": {
+        "label": "Developer",
+        "key": "id",
+        "value": "dev-priya"
+      },
+      "endNode": {
+        "label": "Technology",
+        "key": "name",
+        "value": "React"
+      }
+    },
+    {
+      "type": "INTERESTED_IN",
+      "startNode": {
+        "label": "Developer",
+        "key": "id",
+        "value": "dev-priya"
+      },
+      "endNode": {
+        "label": "Technology",
+        "key": "name",
+        "value": "Next.js"
+      }
+    },
+    {
+      "type": "INTERESTED_IN",
+      "startNode": {
+        "label": "Developer",
+        "key": "id",
+        "value": "dev-rahul"
+      },
+      "endNode": {
+        "label": "Technology",
+        "key": "name",
+        "value": "Node.js"
+      }
+    },
+    {
+      "type": "INTERESTED_IN",
+      "startNode": {
+        "label": "Developer",
+        "key": "id",
+        "value": "dev-rahul"
+      },
+      "endNode": {
+        "label": "Technology",
+        "key": "name",
+        "value": "TypeScript"
+      }
+    },
+    {
+      "type": "INTERESTED_IN",
+      "startNode": {
+        "label": "Developer",
+        "key": "id",
+        "value": "dev-ananya"
+      },
+      "endNode": {
+        "label": "Technology",
+        "key": "name",
+        "value": "Tailwind CSS"
+      }
+    },
+    {
+      "type": "INTERESTED_IN",
+      "startNode": {
+        "label": "Developer",
+        "key": "id",
+        "value": "dev-ananya"
+      },
+      "endNode": {
+        "label": "Technology",
+        "key": "name",
+        "value": "Next.js"
+      }
+    },
+    {
+      "type": "INTERESTED_IN",
+      "startNode": {
+        "label": "Developer",
+        "key": "id",
+        "value": "dev-arjun"
+      },
+      "endNode": {
+        "label": "Technology",
+        "key": "name",
+        "value": "TypeScript"
+      }
+    },
+    {
+      "type": "INTERESTED_IN",
+      "startNode": {
+        "label": "Developer",
+        "key": "id",
+        "value": "dev-sneha"
+      },
+      "endNode": {
+        "label": "Technology",
+        "key": "name",
+        "value": "Next.js"
+      }
+    },
+    {
+      "type": "INTERESTED_IN",
+      "startNode": {
+        "label": "Developer",
+        "key": "id",
+        "value": "dev-rohan"
+      },
+      "endNode": {
+        "label": "Technology",
+        "key": "name",
+        "value": "JavaScript"
+      }
+    }
+  ]
+}

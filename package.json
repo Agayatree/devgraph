@@ -1,0 +1,30 @@
+{
+  "name": "devgraph",
+  "version": "1.0.0",
+  "description": "Developer Skill & Job Graph Application using CognoDB",
+  "main": "server/src/server.js",
+  "scripts": {
+    "install:all": "npm install && npm run install:server && npm run install:client",
+    "install:server": "npm install --prefix server",
+    "install:client": "npm install --prefix client",
+    "seed": "npm run seed --prefix server",
+    "start:server": "npm start --prefix server",
+    "start:client": "npm run dev --prefix client",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "dev": "node dev.js"
+  },
+  "keywords": [
+    "cognodb",
+    "graph",
+    "express",
+    "react",
+    "neo4j",
+    "opencypher"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
